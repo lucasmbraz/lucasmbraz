@@ -1,66 +1,27 @@
-<h2 align="center">Hey there 👋🏼
+## Lucas M. Braz
 
-I am Lucas M. Braz (he/him)
+**Senior / Lead Flutter Engineer · Ex-Spotify**
+I make AI-built apps production-ready: architecture, testing & CI guardrails.
 
-</h2>
+- 🤖 Wrote the architecture and testing rules our CTO and backend engineer follow to ship Flutter code with Claude.
+- 📱 14+ years in mobile, 7 with Flutter. Led Flutter at Spotify's Soundtrap Capture from day one to App Store launch.
+- 🏗️ Feature-based Bloc architecture, local cache and real-time WebSocket updates; offline-first sync with Drift/SQLite and an outbox pattern in my own product, Yukem Messenger.
+- ✅ Unit and widget tests gating every PR in CI; CI/CD with GitHub Actions, Codemagic and Fastlane.
 
-<p align='center'>
-<img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="20" height="20"/> Senior Flutter Developer  |  <img src="https://www.vectorlogo.zone/logos/spotify/spotify-icon.svg" alt="spotify" width="20" height="20"/> Ex-Spotify  |  🌱 Co-Founder
-</p>
+### Connect
 
-<p align='center'>
-<img src= 'https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5'/>  
-</p>
+<a href="https://www.linkedin.com/in/lucas-m-braz/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin%20-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:lmonteirobraz@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-</br>
-
-- <img src="https://www.svgrepo.com/show/407418/shield.svg" alt="code" width="20" height="20"/> 12+ years of experience
-- ❤️ Build delightful user experiences
-- <img src="https://www.svgrepo.com/show/295398/code.svg" alt="code" width="20" height="20"/> Passioned about code quality
-- <img src="https://www.svgrepo.com/show/400683/rocket.svg" alt="code" width="20" height="20"/> CI/CD Enthusiast
-
-
-
-</br>
-
-<h3>Connect 🤝</h3> 
+### Tools
 
 <p align="left">
-<a href="https://github.com/lucasmbraz" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.linkedin.com/in/lucas-m-braz/" target="_blank">
-<img alt="LinkedIn" src="https://img.shields.io/badge/linkedin%20-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:lmonteirobraz@gmail.com">
-<img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://lucasmbraz.com/" target="_blank">
-<img alt="Website" src="https://img.shields.io/badge/www-blue?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-</p> 
-
-</br>
-
-<h3 align="left">Languages and Tools</h3>
-<p align="left"> 
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a>
-  <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> 
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> 
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-
-</br>
-</br>
-
-### **GitHub Analytics**
-
-<p><img  src="https://github-readme-stats.vercel.app/api/top-langs?username=lucasmbraz&show_icons=true&locale=en&layout=compact" alt="lucasmbraz" /></p>
-
-<p><img src="https://github-readme-streak-stats.herokuapp.com/?user=lucasmbraz&" alt="lucasmbraz" /></p>
-
-</br>
-
-<p align='center'>
-<img src= 'https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5'/>  
+  <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" title="Flutter" width="36" height="36"/>
+  <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" title="Dart" width="36" height="36"/>
+  <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" title="Kotlin" width="36" height="36"/>
+  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" alt="Supabase" title="Supabase" width="36" height="36"/>
+  <img src="https://www.vectorlogo.zone/logos/golang/golang-icon.svg" alt="Go" title="Go" width="36" height="36"/>
+  <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" title="GitHub Actions" width="36" height="36"/>
+  <img src="https://cdn.simpleicons.org/fastlane/00F200" alt="Fastlane" title="Fastlane" width="36" height="36"/>
+  <img src="https://cdn.simpleicons.org/codemagic/F45E3F" alt="Codemagic" title="Codemagic" width="36" height="36"/>
 </p>
