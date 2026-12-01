@@ -1,6 +1,6 @@
 ## Lucas M. Braz
 
-**Senior / Lead Flutter Engineer · Ex-Spotify**
+**Senior / Lead Flutter Engineer · Ex-Spotify**<br/>
 I make AI-built apps production-ready: architecture, testing & CI guardrails.
 
 - 🤖 Wrote the architecture and testing rules our CTO and backend engineer follow to ship Flutter code with Claude.
